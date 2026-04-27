@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Soundtrack | Mi Playlist</title>
+    <style>
+        /* Estilos generales con estética de programador */
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #58a6ff;
+            font-family: 'Courier New', Courier, monospace;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            background-color: #161b22;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+            border: 1px solid #30363d;
+            text-align: center;
+        }
+
+        .description {
+            margin-bottom: 25px;
+            font-style: italic;
+            color: #8b949e;
+        }
+
+            .playlist-wrapper {
+            position: relative;
+            max-width: 100%;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        iframe {
+            border: none;
+            max-width: 100%;
+            background: transparent;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #484f58;
+        }
+
+        code {
+            color: #ff7b72;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1><code>console.log("Listening...");</code></h1>
+        <p class="description">Mi selección personal para entrar en el "flow" de desarrollo.</p>
+        
+        <div class="playlist-wrapper">
+            <iframe frameborder="0" allow="clipboard-write" style="border:none;width:100%;height:450px;" src="https://music.yandex.ru/iframe/playlist/joseluisvitte/1020">
+            Escuchar en Yandex Music
+            </iframe>
+        </div>
+    </div>
+
+    <footer>
+        Hecho con &hearts; para programadores
+    </footer>
+
+</body>
+</html>
